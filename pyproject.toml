@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.poetry]
+name = "text-diffusion-mamba"
+version = "0.1.0"
+description = "FastAPI server for Text Diffusion Mamba model"
+authors = ["Your Name <you@example.com>"]
+
+[tool.pytest.ini_options]
+#paths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["src"]
